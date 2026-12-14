@@ -1,8 +1,9 @@
 set -e
 mkdir -p www/fonts assets native/res/layout native/res/xml native/res/drawable
 mv -f index.html manifest.webmanifest sw.js icon-192.png icon-512.png version.json www/
-mv -f icon-only.png assets/
+mv -f icon-only.png icon-foreground.png icon-background.png assets/
 mv -f shams_widget.xml native/res/layout/; mv -f shams_widget_info.xml native/res/xml/; mv -f shams_widget_bg.xml native/res/drawable/
+python3 gen_tones.py
 : > www/fonts.css
 npm i --no-save @fontsource/noto-kufi-arabic @fontsource/ibm-plex-sans-arabic @fontsource/almarai || true
 AR='U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC'
@@ -27,7 +28,7 @@ python3 - <<'PY'
 p='android/app/src/main/AndroidManifest.xml'; s=open(p,encoding='utf-8').read()
 r='<receiver android:name=".ShamsWidget" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/shams_widget_info"/></receiver>'
 s=s.replace('</application>',r+'</application>',1)
-perm='<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/><uses-permission android:name="android.permission.USE_EXACT_ALARM"/><uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>'
+perm='<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/><uses-permission android:name="android.permission.USE_EXACT_ALARM"/><uses-permission android:name="android.permission.POST_NOTIFICATIONS"/><uses-permission android:name="android.permission.VIBRATE"/><uses-permission android:name="android.permission.WAKE_LOCK"/>'
 s=s.replace('<application',perm+'<application',1)
 open(p,'w',encoding='utf-8').write(s)
 PY

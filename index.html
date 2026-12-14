@@ -73,7 +73,7 @@ input[type=time]{text-align:center;font-size:30px;direction:ltr}
 #ov .pulse{width:120px;height:120px;border-radius:50%;background:var(--sun);animation:p 1s infinite;box-shadow:0 0 0 0 var(--glow)}
 @keyframes p{0%{box-shadow:0 0 0 0 var(--sun);transform:scale(1)}70%{box-shadow:0 0 0 50px transparent;transform:scale(1.06)}100%{box-shadow:0 0 0 0 transparent;transform:scale(1)}}
 #ov h3{font-size:42px;margin:14px 0 0;font-weight:300;direction:ltr}
-.card,.day{border-radius:var(--r,20px)}body{font-family:var(--f,'Noto Kufi Arabic'),system-ui,sans-serif}.sw-c{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}.col{width:38px;height:38px;border-radius:50%;border:3px solid transparent;cursor:pointer;background:linear-gradient(135deg,var(--a),var(--b))}.col.on{border-color:var(--ink)}select{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:11px;margin-bottom:8px;font:inherit}.dial.min #tk,.dial.min text{display:none}.dial.bold #arc{stroke-width:14}#ic{width:96px;height:96px;display:block;margin:8px auto}.lbl{font-size:13px;color:var(--mut);margin:12px 0 4px}.x{background:none;border:0;color:var(--mut);font-size:22px;cursor:pointer}input[type=range]{accent-color:var(--sun)}
+.card,.day{border-radius:var(--r,20px)}body{font-family:var(--f,'Noto Kufi Arabic'),system-ui,sans-serif}.sw-c{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}.col{width:38px;height:38px;border-radius:50%;border:3px solid transparent;cursor:pointer;background:linear-gradient(135deg,var(--a),var(--b))}.col.on{border-color:var(--ink)}select{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:11px;margin-bottom:8px;font:inherit}.dial.min #tk,.dial.min text{display:none}.dial.bold #arc{stroke-width:14}#ic{width:96px;height:96px;display:block;margin:8px auto}.lbl{font-size:13px;color:var(--mut);margin:12px 0 4px}.x{background:none;border:0;color:var(--mut);font-size:22px;cursor:pointer}nav.fill svg{fill:currentColor;fill-opacity:.2}nav.bold svg{stroke-width:2.8}@keyframes pop{0%{transform:scale(.7) rotate(-12deg)}60%{transform:scale(1.3) rotate(6deg)}100%{transform:none}}nav button.on svg{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}@keyframes br{50%{filter:drop-shadow(0 10px 44px var(--glow))}}.dial{animation:br 6s ease-in-out infinite}.nomo *{animation:none!important;transition:none!important}#app{position:relative;z-index:1}input[type=range]{accent-color:var(--sun)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -132,7 +132,7 @@ input[type=time]{text-align:center;font-size:30px;direction:ltr}
 <h2>ساعات العالم</h2>
 <input type="text" id="wq" placeholder="ابحث عن مدينة لإضافتها…"><div class="chips" id="wr"></div><div id="wl"></div>
 </section>
-<section id="s5"><h2>تخصيص الهوية</h2><div class="card"><div class="lbl">لوحة الألوان</div><div class="sw-c" id="pl"></div><div class="row"><span class="sub">لون خاص بك</span><input type="color" id="cc" value="#ffb43b"></div><div class="lbl">شكل الساعة</div><div class="chips" id="ds"></div><div class="lbl">الخط</div><div class="chips" id="fs"></div><div class="lbl">استدارة الزوايا</div><input type="range" id="rr" min="6" max="34" style="width:100%"></div><div class="card"><b>أيقونة التطبيق</b><div class="sub">تعرض الوقت الحالي وتتحدّث تلقائيًا</div><canvas id="ic" width="192" height="192"></canvas><div class="chips" id="is"></div><div class="chips" id="ig"></div><p class="sub">أضف «ودجت شمس» من قائمة ودجت الهاتف لعرض الوقت الحي على الشاشة الرئيسية (في تطبيق أندرويد).</p></div><div class="card"><b>المواسم والمناسبات</b><div class="chips" id="ses"></div><div class="sub">زينة متحركة وألوان خاصة لكل موسم</div></div><div class="card"><b>اللغة</b><div class="chips" id="lgs"></div></div><div class="card"><b>تحديث التطبيق</b><div class="sub" id="um"></div><div class="row" style="margin-top:8px"><button class="btn g" id="uc">التحقق من تحديث</button><button class="btn" id="ub" style="display:none">تحديث الآن</button></div></div></section></main>
+<section id="s5"><h2>تخصيص الهوية</h2><div class="card"><div class="lbl">لوحة الألوان</div><div class="sw-c" id="pl"></div><div class="row"><span class="sub">لون خاص بك</span><input type="color" id="cc" value="#ffb43b"></div><div class="lbl">شكل الساعة</div><div class="chips" id="ds"></div><div class="lbl">الخط</div><div class="chips" id="fs"></div><div class="lbl">استدارة الزوايا</div><input type="range" id="rr" min="6" max="34" style="width:100%"></div><div class="card"><b>أيقونة التطبيق</b><div class="sub">تعرض الوقت الحالي وتتحدّث تلقائيًا</div><canvas id="ic" width="192" height="192"></canvas><div class="chips" id="is"></div><div class="chips" id="ig"></div><p class="sub">أضف «ودجت شمس» من قائمة ودجت الهاتف لعرض الوقت الحي على الشاشة الرئيسية (في تطبيق أندرويد).</p></div><div class="card"><b>المواسم والمناسبات</b><div class="chips" id="ses"></div><div class="sub">زينة متحركة وألوان خاصة لكل موسم</div></div><div class="card"><b>أيقونات التبويبات</b><div class="chips" id="nis"></div><b>الحركة</b><div class="chips" id="mos"></div></div><div class="card"><b>اللغة</b><div class="chips" id="lgs"></div></div><div class="card"><b>تحديث التطبيق</b><div class="sub" id="um"></div><div class="row" style="margin-top:8px"><button class="btn g" id="uc">التحقق من تحديث</button><button class="btn" id="ub" style="display:none">تحديث الآن</button></div></div></section></main>
 <nav id="nv"></nav>
 </div>
 
@@ -240,13 +240,13 @@ $('wr').onclick=e=>{const a=e.target.dataset.a;if(a){wc.push(a);$('wq').value=''
 rW();setInterval(rW,15000);
 /* ===== التخصيص ===== */
 const PL=[['شروق','#FFB43B','#FF7A59','#43D1C0'],['واحة','#43D1C0','#3A86FF','#FFB43B'],['ياقوت','#FF5D8F','#B44CFF','#FFC53D'],['غسق','#B79CFF','#FF8FB1','#6EE7D8'],['زمرّد','#4ADE80','#22D3EE','#FDE047'],['عنّاب','#E5484D','#F97316','#FBBF24'],['محيط','#38BDF8','#6366F1','#34D399'],['رمل','#D4A056','#B8623A','#7FB7A4']];
-const FN=['Noto Kufi Arabic','IBM Plex Sans Arabic','Almarai'];let cfg=Object.assign({p:0,d:0,f:0,r:20,is:0,ig:0,cc:null,se:1,lg:0},store.get('cfg',{}));
+const FN=['Noto Kufi Arabic','IBM Plex Sans Arabic','Almarai'];let cfg=Object.assign({p:0,d:0,f:0,r:20,is:0,ig:0,cc:null,se:1,lg:0,ni:0,mo:0},store.get('cfg',{}));
 function ch(k,arr,id){$(id).innerHTML=arr.map((n,i)=>`<button class="chip ${cfg[k]==i?'on':''}" data-k="${k}" data-v="${i}">${n}</button>`).join('')}
 function applyC(){const s=root.style,P=PL[cfg.p];if(cfg.cc){s.setProperty('--sun',cfg.cc);s.setProperty('--sun2','color-mix(in srgb,'+cfg.cc+',#e5484d 45%)');s.setProperty('--tea','color-mix(in srgb,'+cfg.cc+',#2dd4bf 50%)')}else{const Q=SE_p()||[P[1],P[2],P[3]];s.setProperty('--sun',Q[0]);s.setProperty('--sun2',Q[1]);s.setProperty('--tea',Q[2])}
  s.setProperty('--glow','color-mix(in srgb,var(--sun) 25%,transparent)');s.setProperty('--f',"'"+FN[cfg.f]+"'");s.setProperty('--r',cfg.r+'px');
  const d=document.querySelector('.dial').classList;d.toggle('min',cfg.d==1);d.toggle('bold',cfg.d==2);
  $('pl').innerHTML=PL.map((p,i)=>`<button class="col ${!cfg.cc&&cfg.p==i?'on':''}" style="--a:${p[1]};--b:${p[2]}" data-k="p" data-v="${i}" aria-label="${p[0]}"></button>`).join('');
- ch('d',['كلاسيكية','هادئة','جريئة'],'ds');ch('f',FN,'fs');ch('is',['دائرة','منحنٍ','مربع'],'is');ch('ig',['أرقام','تناظرية','قرص'],'ig');ch('se',['بدون','تلقائي','شتاء','رمضان','عيد','احتفال','خريف'],'ses');ch('lg',['العربية','English','Français','Türkçe'],'lgs');$('rr').value=cfg.r;fxSet(curSeason());drawIc()}
+ ch('d',['كلاسيكية','هادئة','جريئة'],'ds');ch('f',FN,'fs');ch('is',['دائرة','منحنٍ','مربع'],'is');ch('ig',['أرقام','تناظرية','قرص'],'ig');ch('se',['بدون','تلقائي','شتاء','رمضان','عيد','احتفال','خريف'],'ses');ch('lg',['العربية','English','Français','Türkçe'],'lgs');ch('ni',['خطية','ممتلئة','عريضة'],'nis');ch('mo',['تشغيل','بدون'],'mos');$('nv').className=['','fill','bold'][cfg.ni|0]||'';document.body.classList.toggle('nomo',cfg.mo==1);$('rr').value=cfg.r;fxSet(curSeason());drawIc()}
 function sv(){store.set('cfg',cfg);applyC()}
 $('s5').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;cfg[b.dataset.k]=+b.dataset.v;if(b.dataset.k==='p')cfg.cc=null;if(b.dataset.k==='lg')setLang();sv()};
 $('cc').oninput=e=>{cfg.cc=e.target.value;sv()};$('rr').oninput=e=>{cfg.r=+e.target.value;sv()};
@@ -258,10 +258,18 @@ function drawIc(){const c=$('ic'),x=c.getContext('2d'),S=192,g=getComputedStyle(
  let l=document.querySelector('link[rel=icon]');if(!l){l=document.createElement('link');l.rel='icon';document.head.appendChild(l)}try{l.href=c.toDataURL()}catch(e){}document.title=p2(H)+':'+p2(d.getMinutes())+' · شمس'}
 
 /* ===== أصلي ===== */
-const VER='1.2.0';
+const VER='1.3.0';
 function isN(){return !!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())}
 function NP(){return isN()&&Capacitor.Plugins?Capacitor.Plugins.LocalNotifications:null}
-async function syncN(){const L=NP();if(!L)return;try{await L.requestPermissions();const q=await L.getPending();if(q.notifications.length)await L.cancel(q);const n=[];al.filter(a=>a.on).forEach(a=>{const [h,m]=a.t.split(':').map(Number),b={title:a.l||'شمس',body:a.t};if(a.d.length)a.d.forEach(d=>n.push({...b,id:(a.id%1e6)*10+d+1,schedule:{on:{weekday:d+1,hour:h,minute:m},allowWhileIdle:true}}));else{const t=new Date();t.setHours(h,m,0,0);if(t<=new Date())t.setDate(t.getDate()+1);n.push({...b,id:(a.id%1e6)*10,schedule:{at:t,allowWhileIdle:true}})}});if(n.length)await L.schedule({notifications:n})}catch(e){}}
+let _ea=0;
+async function syncN(){const L=NP();if(!L)return;try{await L.requestPermissions();
+ if(!_ea){_ea=1;try{const c=await L.checkExactNotificationSetting();if(c.exact_alarm!=='granted')await L.changeExactNotificationSetting()}catch(e){}}
+ for(let i=0;i<14;i++)await L.createChannel({id:'alarm_'+i,name:'شمس '+(i+1),importance:5,visibility:1,vibration:true,lights:true,sound:'tone'+i+'.wav'});
+ const q=await L.getPending();if(q.notifications.length)await L.cancel(q);const n=[];
+ al.filter(a=>a.on).forEach(a=>{const [h,m]=a.t.split(':').map(Number),ti=/^\d+$/.test(a.s||'')&&+a.s<14?+a.s:0,b={title:a.l||'شمس',body:a.t,channelId:'alarm_'+ti,sound:'tone'+ti+'.wav'};
+  if(a.d.length)a.d.forEach(d=>n.push({...b,id:(a.id%1e6)*10+d+1,schedule:{on:{weekday:d+1,hour:h,minute:m},allowWhileIdle:true}}));
+  else{const t=new Date();t.setHours(h,m,0,0);if(t<=new Date())t.setDate(t.getDate()+1);n.push({...b,id:(a.id%1e6)*10,schedule:{at:t,allowWhileIdle:true}})}});
+ if(n.length)await L.schedule({notifications:n})}catch(e){}}
 if(isN()){const q=document.querySelector('#s1 p.sub');if(q)q.textContent='يعمل المنبّه حتى والتطبيق مغلق.'}
 /* ===== تحديث ===== */
 $('um').textContent='الإصدار '+VER;$('uc').onclick=async()=>{const m=$('um');m.textContent='جارٍ التحقق…';try{const r=await fetch('version.json?'+Date.now(),{cache:'no-store'}),j=await r.json();if(j.version&&j.version!==VER){m.textContent='يتوفر تحديث '+j.version;$('ub').style.display='';$('ub').onclick=async()=>{if(isN()&&j.apk){window.open(j.apk,'_blank');return}try{for(const k of await caches.keys())await caches.delete(k);(await navigator.serviceWorker.getRegistrations()).forEach(x=>x.unregister())}catch(e){}location.reload()}}else m.textContent='أنت على أحدث إصدار '+VER}catch(e){m.textContent='تعذّر التحقق من التحديث'}};
@@ -271,10 +279,10 @@ function curSeason(){const s=SK[cfg.se==null?1:cfg.se];if(s==='off')return null;
  if(h.month==9)return'r';if((h.month==10&&h.day<=3)||(h.month==12&&h.day>=10&&h.day<=13))return'e';if((M==12&&D>=30)||(M==1&&D<=2))return'c';if(M==12||M<=2)return'w';if(M==10||M==11)return'a';return null}
 function SE_p(){const s=curSeason();return s&&!cfg.cc?SS[s].p:null}
 function seMsg(){const s=curSeason();return s?SS[s].m+' · ':''}
-const fx=document.createElement('canvas');fx.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5';document.body.appendChild(fx);
+const fx=document.createElement('canvas');fx.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:0;transition:opacity 2s';document.body.appendChild(fx);
 const X=fx.getContext('2d');let PT=[],fxm=null,raf2=0;
 function mk(i){const W=fx.width,H=fx.height,R=Math.random,m=fxm;return{x:R()*W,y:i?R()*H:-12,r:m==='snow'?1.5+R()*3:m==='leaf'?5+R()*5:m==='stars'?.8+R()*1.8:4+R()*4,v:.5+R()*1.5,p:R()*6.3,c:m==='conf'?['#FF5D8F','#FFC53D','#3DD6C6','#B44CFF','#4ADE80'][R()*5|0]:m==='leaf'?['#E8903A','#B8502C','#C9A66B'][R()*3|0]:m==='stars'?'#F2C14E':'#CFE8FF'}}
-function fxSet(s){const m=s?SS[s].fx:null;if(m===fxm)return;fxm=m;cancelAnimationFrame(raf2);fx.width=innerWidth;fx.height=innerHeight;X.clearRect(0,0,fx.width,fx.height);PT=[];if(!m||matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(let i=0;i<({snow:70,stars:45,conf:60,fw:0,leaf:28})[m];i++)PT.push(mk(1));loop()}
+function fxSet(s){let m=s?SS[s].fx:null;if(matchMedia('(prefers-reduced-motion:reduce)').matches||cfg.mo==1)m=null;if(m===fxm)return;fxm=m;cancelAnimationFrame(raf2);fx.width=innerWidth;fx.height=innerHeight;X.clearRect(0,0,fx.width,fx.height);PT=[];if(!m)return;for(let i=0;i<({snow:70,stars:45,conf:60,fw:0,leaf:28})[m];i++)PT.push(mk(1));loop();setTimeout(()=>{fx.style.opacity=1},900)}
 addEventListener('resize',()=>{fx.width=innerWidth;fx.height=innerHeight});
 function loop(){const W=fx.width,H=fx.height,t=Date.now()/1000,R=Math.random;X.clearRect(0,0,W,H);
  if(fxm==='stars'){X.fillStyle='#F2C14E';X.beginPath();X.arc(56,96,24,0,7);X.fill();X.globalCompositeOperation='destination-out';X.beginPath();X.arc(66,90,21,0,7);X.fill();X.globalCompositeOperation='source-over'}
@@ -388,6 +396,12 @@ const EN=`شمس|Shams
 يتوفر تحديث|Update available
 تعذّر التحقق من التحديث|Could not check for updates
 الإصدار|Version
+أيقونات التبويبات|Tab icons
+الحركة|Motion
+خطية|Line
+ممتلئة|Filled
+عريضة|Bold
+تشغيل|On
 كلاسيكي|Classic
 جرس|Bell
 ديجيتال|Digital
@@ -550,6 +564,12 @@ const FT=`شمس|Shams|Shams
 يتوفر تحديث|Mise à jour disponible|Güncelleme mevcut
 تعذّر التحقق من التحديث|Impossible de vérifier|Güncelleme denetlenemedi
 الإصدار|Version|Sürüm
+أيقونات التبويبات|Icônes des onglets|Sekme simgeleri
+الحركة|Animation|Hareket
+خطية|Ligne|Çizgi
+ممتلئة|Remplie|Dolu
+عريضة|Grasse|Kalın
+تشغيل|Activé|Açık
 كلاسيكي|Classique|Klasik
 جرس|Cloche|Zil
 ديجيتال|Numérique|Dijital
